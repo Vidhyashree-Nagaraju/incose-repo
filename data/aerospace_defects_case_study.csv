@@ -1,0 +1,141 @@
+defect_id,discovery_time,severity,severity_label,subsystem,subsystem_id,fault_class,fault_class_id,recurrence,recurrence_ref,fix_complexity,test_phase,test_phase_id,integration_marker,window_id,complexity,confidence,description
+1,12.46,0,Minor,Communications,3,Logic,1,0,,0.423,Unit,1,0,0,0,1.0,Algorithm error in Communications module causing incorrect non-critical warnings. Low priority.
+2,13.85,0,Minor,Navigation,1,Logic,1,0,,0.19,Unit,1,0,0,0,1.0,Algorithm error in Navigation module causing incorrect non-critical warnings. Low priority. Straightforward fix.
+3,17.11,0,Minor,Thermal,5,Logic,1,0,,0.543,Unit,1,0,0,0,1.0,Algorithm error in Thermal module causing incorrect non-critical warnings. Low priority.
+4,19.26,0,Minor,Communications,3,Configuration,4,0,,0.229,Unit,1,0,0,0,1.0,Configuration parameter error in Communications initialization. Low priority. Straightforward fix.
+5,21.16,0,Minor,Thermal,5,Logic,1,0,,0.286,Unit,1,0,0,0,1.0,Logic fault detected in Thermal processing routine during Unit testing. Low priority. Straightforward fix.
+6,22.03,0,Minor,Thermal,5,Logic,1,0,,0.642,Unit,1,0,0,0,1.0,Logic fault detected in Thermal processing routine during Unit testing. Minor issue.
+7,24.96,0,Minor,Navigation,1,Logic,1,1,6.0,0.29,Unit,1,0,0,0,1.0,Logic fault detected in Navigation processing routine during Unit testing. Minor issue. Similar to defect #6.0. Straightforward fix.
+8,33.28,2,Critical,Communications,3,Logic,1,0,,0.872,Unit,1,1,1,1,1.0,Logic fault detected in Communications processing routine during Unit testing. Critical severity. Complex fix requiring cross-module changes.
+9,34.53,2,Critical,Control,2,Logic,1,0,,0.714,Unit,1,1,1,1,1.0,Logic fault detected in Control processing routine during Unit testing. Critical severity. Complex fix requiring cross-module changes.
+10,38.66,2,Critical,Power,4,Logic,1,1,4.0,0.589,Unit,1,0,1,1,1.0,Logic fault detected in Power processing routine during Unit testing. Critical severity. Similar to defect #4.0.
+11,42.53,2,Critical,Communications,3,Logic,1,0,,0.513,Unit,1,0,1,1,1.0,Algorithm error in Communications module causing incorrect system failure. High priority.
+12,43.89,2,Critical,Thermal,5,Interface,2,1,2.0,0.829,Unit,1,0,1,1,1.0,Data format inconsistency at Thermal boundary during Unit testing. Critical severity. Similar to defect #2.0. Complex fix requiring cross-module changes.
+13,45.67,2,Critical,Power,4,Logic,1,0,,0.731,Unit,1,0,1,1,1.0,Logic fault detected in Power processing routine during Unit testing. High priority. Complex fix requiring cross-module changes.
+14,49.18,2,Critical,Navigation,1,Logic,1,1,10.0,0.646,Unit,1,0,1,1,1.0,Algorithm error in Navigation module causing incorrect safety-critical malfunction. High priority. Similar to defect #10.0.
+15,50.76,2,Critical,Navigation,1,Logic,1,0,,0.564,Unit,1,0,1,1,1.0,Logic fault detected in Navigation processing routine during Unit testing. Critical severity.
+16,50.77,2,Critical,Communications,3,Timing/Resource,3,0,,0.948,Unit,1,0,1,1,1.0,Timing violation in Communications module under high load conditions. Critical severity. Complex fix requiring cross-module changes.
+17,51.54,2,Critical,Communications,3,Logic,1,0,,0.842,Unit,1,0,1,1,1.0,Algorithm error in Communications module causing incorrect safety-critical malfunction. Critical severity. Complex fix requiring cross-module changes.
+18,53.68,2,Critical,Navigation,1,Logic,1,1,1.0,0.651,Unit,1,0,1,1,1.0,Logic fault detected in Navigation processing routine during Unit testing. High priority. Similar to defect #1.0.
+19,53.77,2,Critical,Communications,3,Logic,1,0,,0.727,Unit,1,0,1,1,1.0,Algorithm error in Communications module causing incorrect safety-critical malfunction. High priority. Complex fix requiring cross-module changes.
+20,55.17,2,Critical,Control,2,Logic,1,0,,0.796,Unit,1,0,1,1,1.0,Logic fault detected in Control processing routine during Unit testing. High priority. Complex fix requiring cross-module changes.
+21,60.35,2,Critical,Navigation,1,Timing/Resource,3,0,,0.479,Unit,1,0,1,1,1.0,Timing violation in Navigation module under high load conditions. High priority.
+22,63.19,2,Critical,Thermal,5,Logic,1,0,,0.723,Unit,1,0,1,1,1.0,Algorithm error in Thermal module causing incorrect system failure. Critical severity. Complex fix requiring cross-module changes.
+23,64.41,2,Critical,Thermal,5,Configuration,4,0,,0.667,Unit,1,0,1,1,1.0,Settings mismatch in Thermal after build update. High priority.
+24,66.95,2,Critical,Control,2,Logic,1,0,,0.373,Unit,1,1,1,1,1.0,Logic fault detected in Control processing routine during Unit testing. High priority.
+25,70.11,0,Minor,Thermal,5,Logic,1,0,,0.285,Unit,1,1,0,0,1.0,Logic fault detected in Thermal processing routine during Unit testing. Low priority. Straightforward fix.
+26,70.67,0,Minor,Navigation,1,Logic,1,0,,0.054,Unit,1,1,0,0,1.0,Algorithm error in Navigation module causing incorrect non-critical warnings. Minor issue. Straightforward fix.
+27,71.08,0,Minor,Thermal,5,Logic,1,0,,0.361,Unit,1,1,0,0,1.0,Logic fault detected in Thermal processing routine during Unit testing. Minor issue.
+28,74.72,0,Minor,Thermal,5,Interface,2,0,,0.018,Unit,1,1,0,0,1.0,Data format inconsistency at Thermal boundary during Unit testing. Low priority. Straightforward fix.
+29,78.37,0,Minor,Power,4,Timing/Resource,3,0,,0.259,Unit,1,0,0,0,1.0,Resource contention issue in Power during concurrent operations. Minor issue. Straightforward fix.
+30,78.39,0,Minor,Power,4,Logic,1,0,,0.481,Unit,1,0,0,0,1.0,Algorithm error in Power module causing incorrect non-critical warnings. Low priority.
+31,78.76,0,Minor,Control,2,Logic,1,0,,0.629,Unit,1,0,0,0,1.0,Logic fault detected in Control processing routine during Unit testing. Low priority.
+32,79.94,0,Minor,Navigation,1,Logic,1,1,24.0,0.393,Unit,1,0,0,0,1.0,Algorithm error in Navigation module causing incorrect non-critical warnings. Low priority. Similar to defect #24.0.
+33,81.2,0,Minor,Communications,3,Logic,1,0,,0.172,Integration,2,0,0,0,1.0,Logic fault detected in Communications processing routine during Integration testing. Low priority. Straightforward fix.
+34,82.13,0,Minor,Communications,3,Interface,2,0,,0.331,Integration,2,0,0,0,1.0,Interface mismatch between Communications and Power subsystems. Low priority.
+35,83.48,0,Minor,Power,4,Timing/Resource,3,0,,0.172,Integration,2,0,0,0,1.0,Timing violation in Power module under high load conditions. Low priority. Straightforward fix.
+36,85.38,0,Minor,Control,2,Interface,2,0,,0.325,Integration,2,0,0,0,1.0,Data format inconsistency at Control boundary during Integration testing. Minor issue.
+37,85.41,0,Minor,Power,4,Interface,2,0,,0.259,Integration,2,0,0,0,1.0,Data format inconsistency at Power boundary during Integration testing. Low priority. Straightforward fix.
+38,86.45,0,Minor,Navigation,1,Logic,1,0,,0.234,Integration,2,0,0,0,1.0,Algorithm error in Navigation module causing incorrect non-critical warnings. Low priority. Straightforward fix.
+39,86.56,0,Minor,Navigation,1,Interface,2,0,,0.214,Integration,2,0,0,0,1.0,Interface mismatch between Navigation and Control subsystems. Minor issue. Straightforward fix.
+40,87.56,0,Minor,Navigation,1,Timing/Resource,3,0,,0.274,Integration,2,0,0,0,1.0,Timing violation in Navigation module under high load conditions. Minor issue. Straightforward fix.
+41,87.66,0,Minor,Thermal,5,Interface,2,0,,0.199,Integration,2,0,0,0,1.0,Interface mismatch between Thermal and Power subsystems. Minor issue. Straightforward fix.
+42,87.99,0,Minor,Navigation,1,Configuration,4,0,,0.491,Integration,2,0,0,0,1.0,Settings mismatch in Navigation after build update. Low priority.
+43,88.93,0,Minor,Control,2,Interface,2,0,,0.29,Integration,2,0,0,0,1.0,Interface mismatch between Control and Thermal subsystems. Low priority. Straightforward fix.
+44,91.58,0,Minor,Navigation,1,Interface,2,0,,0.672,Integration,2,0,0,0,1.0,Interface mismatch between Navigation and Thermal subsystems. Minor issue.
+45,93.43,0,Minor,Thermal,5,Interface,2,0,,0.009,Integration,2,0,0,0,1.0,Interface mismatch between Thermal and Navigation subsystems. Low priority. Straightforward fix.
+46,94.54,0,Minor,Communications,3,Interface,2,0,,0.103,Integration,2,0,0,0,1.0,Interface mismatch between Communications and Control subsystems. Low priority. Straightforward fix.
+47,94.8,0,Minor,Power,4,Interface,2,0,,0.196,Integration,2,0,0,0,1.0,Interface mismatch between Power and Control subsystems. Low priority. Straightforward fix.
+48,97.44,0,Minor,Communications,3,Interface,2,0,,0.166,Integration,2,0,0,0,1.0,Interface mismatch between Communications and Power subsystems. Low priority. Straightforward fix.
+49,97.69,0,Minor,Navigation,1,Interface,2,0,,0.273,Integration,2,0,0,0,1.0,Interface mismatch between Navigation and Power subsystems. Minor issue. Straightforward fix.
+50,98.29,0,Minor,Control,2,Configuration,4,0,,0.31,Integration,2,0,0,0,1.0,Settings mismatch in Control after build update. Low priority.
+51,98.7,0,Minor,Communications,3,Configuration,4,0,,0.35,Integration,2,0,0,0,1.0,Configuration parameter error in Communications initialization. Low priority.
+52,99.18,0,Minor,Thermal,5,Timing/Resource,3,0,,0.462,Integration,2,0,0,0,1.0,Resource contention issue in Thermal during concurrent operations. Minor issue.
+53,99.39,0,Minor,Communications,3,Interface,2,0,,0.228,Integration,2,0,0,0,1.0,Data format inconsistency at Communications boundary during Integration testing. Low priority. Straightforward fix.
+54,99.79,0,Minor,Thermal,5,Interface,2,0,,0.593,Integration,2,0,0,0,1.0,Interface mismatch between Thermal and Communications subsystems. Low priority.
+55,100.32,0,Minor,Navigation,1,Interface,2,0,,0.278,Integration,2,0,0,0,1.0,Data format inconsistency at Navigation boundary during Integration testing. Low priority. Straightforward fix.
+56,100.4,0,Minor,Navigation,1,Interface,2,0,,0.166,Integration,2,0,0,0,1.0,Interface mismatch between Navigation and Communications subsystems. Minor issue. Straightforward fix.
+57,102.15,0,Minor,Control,2,Interface,2,0,,0.444,Integration,2,0,0,0,1.0,Data format inconsistency at Control boundary during Integration testing. Minor issue.
+58,102.2,0,Minor,Control,2,Interface,2,0,,0.138,Integration,2,0,0,0,1.0,Interface mismatch between Control and Communications subsystems. Minor issue. Straightforward fix.
+59,102.7,0,Minor,Thermal,5,Logic,1,0,,0.382,Integration,2,0,0,0,1.0,Logic fault detected in Thermal processing routine during Integration testing. Minor issue.
+60,103.3,0,Minor,Navigation,1,Interface,2,0,,0.197,Integration,2,0,0,0,1.0,Data format inconsistency at Navigation boundary during Integration testing. Minor issue. Straightforward fix.
+61,105.58,0,Minor,Thermal,5,Interface,2,0,,0.012,Integration,2,1,0,0,1.0,Data format inconsistency at Thermal boundary during Integration testing. Low priority. Straightforward fix.
+62,105.85,0,Minor,Thermal,5,Timing/Resource,3,0,,0.389,Integration,2,1,0,0,1.0,Timing violation in Thermal module under high load conditions. Low priority.
+63,106.81,0,Minor,Communications,3,Interface,2,1,3.0,0.406,Integration,2,1,0,0,1.0,Interface mismatch between Communications and Control subsystems. Low priority. Similar to defect #3.0.
+64,108.05,0,Minor,Control,2,Interface,2,0,,0.122,Integration,2,1,0,0,1.0,Data format inconsistency at Control boundary during Integration testing. Low priority. Straightforward fix.
+65,116.38,1,Major,Communications,3,Interface,2,0,,0.566,Integration,2,0,2,1,1.0,Interface mismatch between Communications and Thermal subsystems. Moderate severity.
+66,124.48,1,Major,Thermal,5,Interface,2,0,,0.737,Integration,2,0,2,1,1.0,Interface mismatch between Thermal and Navigation subsystems. Moderate severity. Complex fix requiring cross-module changes.
+67,124.97,1,Major,Communications,3,Interface,2,0,,0.636,Integration,2,0,2,1,1.0,Interface mismatch between Communications and Thermal subsystems. Requires attention.
+68,125.55,1,Major,Navigation,1,Interface,2,1,26.0,0.634,Integration,2,0,2,1,1.0,Interface mismatch between Navigation and Communications subsystems. Requires attention. Similar to defect #26.0.
+69,126.97,1,Major,Communications,3,Timing/Resource,3,0,,0.526,Integration,2,0,2,1,1.0,Resource contention issue in Communications during concurrent operations. Requires attention.
+70,127.05,1,Major,Communications,3,Interface,2,0,,0.729,Integration,2,0,2,1,1.0,Interface mismatch between Communications and Navigation subsystems. Requires attention. Complex fix requiring cross-module changes.
+71,128.62,1,Major,Power,4,Logic,1,0,,0.47,Integration,2,0,2,1,1.0,Logic fault detected in Power processing routine during Integration testing. Moderate severity.
+72,130.04,1,Major,Control,2,Interface,2,0,,0.275,Integration,2,0,2,1,1.0,Data format inconsistency at Control boundary during Integration testing. Moderate severity. Straightforward fix.
+73,132.54,1,Major,Communications,3,Interface,2,0,,0.607,Integration,2,0,2,1,1.0,Interface mismatch between Communications and Navigation subsystems. Moderate severity.
+74,133.99,1,Major,Thermal,5,Interface,2,0,,0.599,Integration,2,0,2,1,1.0,Interface mismatch between Thermal and Control subsystems. Requires attention.
+75,137.88,1,Major,Thermal,5,Interface,2,0,,0.63,Integration,2,1,2,1,1.0,Data format inconsistency at Thermal boundary during Integration testing. Requires attention.
+76,138.82,1,Major,Navigation,1,Interface,2,0,,0.449,Integration,2,1,2,1,1.0,Interface mismatch between Navigation and Power subsystems. Requires attention.
+77,140.48,0,Minor,Power,4,Interface,2,0,,0.292,Integration,2,1,0,0,1.0,Data format inconsistency at Power boundary during Integration testing. Minor issue. Straightforward fix.
+78,140.9,0,Minor,Power,4,Interface,2,0,,0.152,Integration,2,1,0,0,1.0,Data format inconsistency at Power boundary during Integration testing. Low priority. Straightforward fix.
+79,141.53,0,Minor,Thermal,5,Interface,2,0,,0.447,Integration,2,1,0,0,1.0,Data format inconsistency at Thermal boundary during Integration testing. Minor issue.
+80,142.82,0,Minor,Navigation,1,Configuration,4,0,,0.207,Integration,2,1,0,0,1.0,Configuration parameter error in Navigation initialization. Minor issue. Straightforward fix.
+81,144.89,0,Minor,Communications,3,Interface,2,0,,0.418,Integration,2,1,0,0,1.0,Data format inconsistency at Communications boundary during Integration testing. Minor issue.
+82,145.71,0,Minor,Communications,3,Interface,2,0,,0.202,Integration,2,0,0,0,1.0,Data format inconsistency at Communications boundary during Integration testing. Low priority. Straightforward fix.
+83,146.1,0,Minor,Control,2,Configuration,4,0,,0.356,Integration,2,0,0,0,1.0,Settings mismatch in Control after build update. Low priority.
+84,146.11,0,Minor,Thermal,5,Interface,2,0,,0.46,Integration,2,0,0,0,1.0,Data format inconsistency at Thermal boundary during Integration testing. Minor issue.
+85,146.34,0,Minor,Control,2,Interface,2,0,,0.576,Integration,2,0,0,0,1.0,Interface mismatch between Control and Thermal subsystems. Minor issue.
+86,146.68,0,Minor,Communications,3,Logic,1,0,,0.59,Integration,2,0,0,0,1.0,Algorithm error in Communications module causing incorrect non-critical warnings. Minor issue.
+87,148.15,0,Minor,Thermal,5,Interface,2,0,,0.358,Integration,2,0,0,0,1.0,Interface mismatch between Thermal and Communications subsystems. Minor issue.
+88,149.26,0,Minor,Communications,3,Configuration,4,0,,0.459,Integration,2,0,0,0,1.0,Settings mismatch in Communications after build update. Low priority.
+89,149.58,0,Minor,Power,4,Interface,2,0,,0.151,Integration,2,0,0,0,1.0,Interface mismatch between Power and Thermal subsystems. Low priority. Straightforward fix.
+90,152.32,0,Minor,Control,2,Interface,2,0,,0.478,Integration,2,0,0,0,1.0,Data format inconsistency at Control boundary during Integration testing. Low priority.
+91,153.53,0,Minor,Navigation,1,Interface,2,0,,0.775,Integration,2,0,0,0,1.0,Data format inconsistency at Navigation boundary during Integration testing. Minor issue. Complex fix requiring cross-module changes.
+92,153.97,0,Minor,Communications,3,Interface,2,0,,0.235,Integration,2,0,0,0,1.0,Interface mismatch between Communications and Control subsystems. Minor issue. Straightforward fix.
+93,158.03,0,Minor,Navigation,1,Interface,2,0,,0.41,Integration,2,1,0,0,1.0,Interface mismatch between Navigation and Thermal subsystems. Minor issue.
+94,158.87,0,Minor,Communications,3,Interface,2,0,,0.107,Integration,2,1,0,0,1.0,Data format inconsistency at Communications boundary during Integration testing. Minor issue. Straightforward fix.
+95,161.92,2,Critical,Power,4,Timing/Resource,3,0,,0.392,System,3,1,3,0,1.0,Resource contention issue in Power during concurrent operations. Critical severity.
+96,162.76,2,Critical,Thermal,5,Logic,1,0,,0.612,System,3,1,3,0,1.0,Logic fault detected in Thermal processing routine during System testing. Critical severity.
+97,165.36,2,Critical,Communications,3,Timing/Resource,3,0,,0.759,System,3,0,3,0,1.0,Timing violation in Communications module under high load conditions. Critical severity. Complex fix requiring cross-module changes.
+98,170.0,2,Critical,Control,2,Timing/Resource,3,0,,0.663,System,3,1,3,0,1.0,Timing violation in Control module under high load conditions. Critical severity.
+99,170.62,2,Critical,Control,2,Timing/Resource,3,0,,0.888,System,3,1,3,0,1.0,Resource contention issue in Control during concurrent operations. High priority. Complex fix requiring cross-module changes.
+100,171.99,2,Critical,Communications,3,Timing/Resource,3,0,,0.711,System,3,1,3,0,1.0,Resource contention issue in Communications during concurrent operations. Critical severity. Complex fix requiring cross-module changes.
+101,174.4,2,Critical,Communications,3,Timing/Resource,3,0,,0.532,System,3,1,3,0,1.0,Resource contention issue in Communications during concurrent operations. Critical severity.
+102,175.24,0,Minor,Power,4,Timing/Resource,3,0,,0.442,System,3,1,0,0,1.0,Resource contention issue in Power during concurrent operations. Minor issue.
+103,176.8,0,Minor,Communications,3,Timing/Resource,3,0,,0.22,System,3,1,0,0,1.0,Resource contention issue in Communications during concurrent operations. Minor issue. Straightforward fix.
+104,177.68,0,Minor,Navigation,1,Timing/Resource,3,0,,0.167,System,3,1,0,0,1.0,Resource contention issue in Navigation during concurrent operations. Low priority. Straightforward fix.
+105,178.85,0,Minor,Control,2,Timing/Resource,3,0,,0.267,System,3,1,0,0,1.0,Timing violation in Control module under high load conditions. Minor issue. Straightforward fix.
+106,179.4,0,Minor,Communications,3,Timing/Resource,3,0,,0.17,System,3,1,0,0,1.0,Resource contention issue in Communications during concurrent operations. Low priority. Straightforward fix.
+107,181.1,0,Minor,Navigation,1,Timing/Resource,3,0,,0.539,System,3,0,0,0,1.0,Resource contention issue in Navigation during concurrent operations. Minor issue.
+108,181.92,0,Minor,Control,2,Interface,2,0,,0.451,System,3,0,0,0,1.0,Interface mismatch between Control and Navigation subsystems. Minor issue.
+109,183.8,0,Minor,Navigation,1,Timing/Resource,3,0,,0.263,System,3,0,0,0,1.0,Timing violation in Navigation module under high load conditions. Minor issue. Straightforward fix.
+110,186.79,0,Minor,Control,2,Timing/Resource,3,0,,0.302,System,3,0,0,0,1.0,Resource contention issue in Control during concurrent operations. Low priority.
+111,187.19,0,Minor,Thermal,5,Timing/Resource,3,0,,0.321,System,3,0,0,0,1.0,Timing violation in Thermal module under high load conditions. Minor issue.
+112,191.31,0,Minor,Power,4,Timing/Resource,3,0,,0.211,System,3,0,0,0,1.0,Resource contention issue in Power during concurrent operations. Minor issue. Straightforward fix.
+113,191.8,0,Minor,Control,2,Timing/Resource,3,0,,0.114,System,3,0,0,0,1.0,Timing violation in Control module under high load conditions. Minor issue. Straightforward fix.
+114,193.57,0,Minor,Communications,3,Timing/Resource,3,0,,0.235,System,3,0,0,0,1.0,Resource contention issue in Communications during concurrent operations. Low priority. Straightforward fix.
+115,195.03,0,Minor,Control,2,Interface,2,0,,0.64,System,3,0,0,0,1.0,Data format inconsistency at Control boundary during System testing. Low priority.
+116,195.53,0,Minor,Thermal,5,Logic,1,0,,0.103,System,3,0,0,0,1.0,Logic fault detected in Thermal processing routine during System testing. Low priority. Straightforward fix.
+117,196.02,0,Minor,Communications,3,Timing/Resource,3,0,,0.294,System,3,0,0,0,1.0,Resource contention issue in Communications during concurrent operations. Low priority. Straightforward fix.
+118,197.31,0,Minor,Power,4,Timing/Resource,3,0,,0.137,System,3,0,0,0,1.0,Timing violation in Power module under high load conditions. Minor issue. Straightforward fix.
+119,197.66,0,Minor,Communications,3,Timing/Resource,3,0,,0.272,System,3,0,0,0,1.0,Timing violation in Communications module under high load conditions. Minor issue. Straightforward fix.
+120,199.11,0,Minor,Power,4,Timing/Resource,3,0,,0.141,System,3,0,0,0,1.0,Timing violation in Power module under high load conditions. Minor issue. Straightforward fix.
+121,201.31,0,Minor,Communications,3,Timing/Resource,3,0,,0.13,System,3,1,0,0,1.0,Resource contention issue in Communications during concurrent operations. Minor issue. Straightforward fix.
+122,201.65,0,Minor,Navigation,1,Configuration,4,0,,0.29,System,3,1,0,0,1.0,Configuration parameter error in Navigation initialization. Minor issue. Straightforward fix.
+123,203.68,0,Minor,Control,2,Logic,1,0,,0.369,System,3,1,0,0,1.0,Algorithm error in Control module causing incorrect minor display issues. Low priority.
+124,204.03,0,Minor,Power,4,Timing/Resource,3,0,,0.227,System,3,1,0,0,1.0,Timing violation in Power module under high load conditions. Low priority. Straightforward fix.
+125,207.03,1,Major,Thermal,5,Logic,1,1,107.0,0.611,System,3,1,4,0,1.0,Algorithm error in Thermal module causing incorrect partial functionality loss. Requires attention. Similar to defect #107.0.
+126,207.16,1,Major,Navigation,1,Timing/Resource,3,0,,0.877,System,3,1,4,0,1.0,Timing violation in Navigation module under high load conditions. Requires attention. Complex fix requiring cross-module changes.
+127,218.26,1,Major,Control,2,Timing/Resource,3,0,,0.577,System,3,0,4,0,1.0,Timing violation in Control module under high load conditions. Moderate severity.
+128,218.67,1,Major,Navigation,1,Timing/Resource,3,0,,0.412,System,3,0,4,0,1.0,Resource contention issue in Navigation during concurrent operations. Requires attention.
+129,231.65,1,Major,Thermal,5,Interface,2,0,,0.634,System,3,1,4,0,1.0,Interface mismatch between Thermal and Control subsystems. Moderate severity.
+130,237.89,0,Minor,Control,2,Timing/Resource,3,0,,0.24,System,3,1,0,0,1.0,Resource contention issue in Control during concurrent operations. Minor issue. Straightforward fix.
+131,240.1,0,Minor,Thermal,5,Configuration,4,0,,0.557,System,3,0,0,0,1.0,Settings mismatch in Thermal after build update. Low priority.
+132,253.44,2,Critical,Control,2,Timing/Resource,3,0,,0.736,System,3,1,5,1,1.0,Resource contention issue in Control during concurrent operations. High priority. Complex fix requiring cross-module changes.
+133,254.87,2,Critical,Navigation,1,Interface,2,0,,0.617,System,3,1,5,1,1.0,Data format inconsistency at Navigation boundary during System testing. High priority.
+134,264.87,2,Critical,Control,2,Configuration,4,0,,0.984,Acceptance,4,0,5,1,1.0,Configuration parameter error in Control initialization. High priority. Complex fix requiring cross-module changes.
+135,266.23,2,Critical,Control,2,Configuration,4,0,,0.844,Acceptance,4,0,5,1,1.0,Settings mismatch in Control after build update. High priority. Complex fix requiring cross-module changes.
+136,278.63,2,Critical,Communications,3,Interface,2,1,22.0,0.818,Acceptance,4,0,5,1,1.0,Interface mismatch between Communications and Power subsystems. High priority. Similar to defect #22.0. Complex fix requiring cross-module changes.
+137,285.74,2,Critical,Power,4,Configuration,4,0,,0.297,Acceptance,4,0,5,1,1.0,Configuration parameter error in Power initialization. High priority. Straightforward fix.
+138,287.23,2,Critical,Communications,3,Configuration,4,0,,0.949,Acceptance,4,0,5,1,1.0,Settings mismatch in Communications after build update. High priority. Complex fix requiring cross-module changes.
+139,289.4,2,Critical,Control,2,Configuration,4,0,,0.867,Acceptance,4,0,5,1,1.0,Configuration parameter error in Control initialization. High priority. Complex fix requiring cross-module changes.
+140,297.35,2,Critical,Control,2,Configuration,4,0,,0.837,Acceptance,4,1,5,1,1.0,Settings mismatch in Control after build update. High priority. Complex fix requiring cross-module changes.
