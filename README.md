@@ -107,12 +107,17 @@ This work demonstrates the conceptual behavior of the framework under controlled
 ## Citation
 
 ```bibtex
-@inproceedings{jadhav2026hybridsrgm,
-  title     = {A Hybrid LLM-SRGM Framework for AI-Enabled Reliability
-               Assessment in Safety-Critical Software Systems},
+@article{jadhav2026hybridsrgm,
+  title     = {A Hybrid LLM-SRGM Framework for AI-Enabled Reliability Assessment in Safety-Critical Software Systems},
   author    = {Jadhav, Shrenik and Stone, Caleb and Nagaraju, Vidhyashree},
-  booktitle = {INCOSE International Symposium},
-  year      = {2026}
+  journal   = {INCOSE International Symposium},
+  volume    = {36},
+  number    = {1},
+  pages     = {426--439},
+  year      = {2026},
+  publisher = {Wiley},
+  doi       = {10.1002/iis2.70141},
+  url       = {https://incose.onlinelibrary.wiley.com/doi/abs/10.1002/iis2.70141}
 }
 ```
 
